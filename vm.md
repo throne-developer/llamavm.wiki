@@ -1,0 +1,1 @@
+![vm](https://github.com/throne-developer/llamavm/blob/master/docs/photos/vm.png)
